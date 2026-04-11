@@ -234,7 +234,7 @@ múltiplos de 3 entre 1 e 200 (incluindo os limites). Armazene o resultado
 let soma1 = 0;
 let multdetres = 0;
 
-for (i = 3; i <= 200; i +=3) {
+for (let i = 3; i <= 200; i +=3) {
   soma1 += i
   multdetres++
 }
@@ -308,15 +308,15 @@ o novo array na variável resposta08.
 */
 // Escreva o código da solução abaixo:
 
-let contador7 = 0;                     
-const itemrevertido = []; // array que vai receber os itens em ordem reversa
+const itemrevertido = [];
+let contador = 0;
 
-for (let i = itensDomesticos.length - 1; i >= 0; i--) {  // percorre os índices do array original de trás pra frente
-  itemrevertido[contador7] = itensDomesticos[i];         // adiciona o item na posição correta do novo array
-  contador7++;                                      
-}
-
-export const resposta08 = itemrevertido;
+for (let i = itensDomesticos.length - 1; i >= 0; i--) {
+itemrevertido.push(itensDomesticos[i])
+  contador++
+ }
+    export const resposta08 = itemrevertido;
+    console.log(contador);
 
 // Lista para as questões 9 a 12:
 const petsExoticos = [
@@ -331,12 +331,13 @@ novo array na variável resposta09.
 */
 // Escreva o código da solução abaixo:
 
-const bichos0 = []
-for (let items3 of petsExoticos) {
-  items3 = items3.toUpperCase()
-  bichos0.push(items3)
+const bichas = [];
+
+for (let peti of petsExoticos) {
+  bichas.push(peti.toUpperCase())
 }
-export const resposta09 = bichos0
+
+export const resposta09 = bichas;
 
 /* Questão 10
 Com a mesma lista de pets exóticos acima, use um laço de repetição for...of para
@@ -389,4 +390,13 @@ const petsExoticos = [
 */
 // Escreva o código da solução abaixo:
 
-export const resposta12 = false
+let resposta = "não encontrado";
+
+for (let petis of  petsExoticos) {
+  if (petis[0] === "s") {
+    resposta = petis;
+    break;
+  }
+}
+
+export const resposta12 =  resposta

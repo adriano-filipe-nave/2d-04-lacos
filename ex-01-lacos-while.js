@@ -174,13 +174,14 @@ Crie um laço de repetição while que armazene em uma variável a soma dos núm
 de 1 a 32. Envie o valor resultante na variável resposta01.
 */
 // Escreva o código da solução abaixo:
-let number = 1;
 let soma = 0;
-while(number <= 32){
-   soma = soma + number;
-   number++;
-   }
-export const resposta01 = soma;
+let number = 1;
+
+while (number <= 32) {
+  soma += number;
+  number++;
+  }
+export const resposta01 = soma
 
 /* Questão 02
 Utilizando um laço de repetição while, calcule a soma de todos os números ímpares
@@ -188,14 +189,13 @@ de 1 até 50 (incluindo 50). Armazene o resultado da soma na variável resposta0
 */
 // Escreva o código da solução abaixo:
 let soma1 = 0;
-let impar = 1;
-while(impar <= 50) {
-    soma1 += impar;
-    impar += 2;
+let impar1 = 1;
 
-}
-
-export const resposta02 = soma1;
+while (impar1 <= 50) {
+  soma1 += impar1
+    impar1 += 2  
+  }
+  export const resposta02 = soma1;
 
 /* Questão 03
 Crie um laço de repetição while que conte quantos números negativos existem no
@@ -204,17 +204,18 @@ const numeros = [15, -3, 8, -12, 0, -7, 22, -1, 9, -5, 18, -2]
 */
 // Escreva o código da solução abaixo:
 
-const numeroQ = [15, -3, 8, -12, 0, -7, 22, -1, 9, -5, 18, -2];
+const  numeros =  [15, -3, 8, -12, 0, -7, 22, -1, 9, -5, 18, -2]
 let contador = 0;
-let i = 0
-while (i < numeroQ.length){
-  if (numeroQ[i] < 0) {
-    contador++;
-  }
-  i++
-}
-export const resposta03 = contador;
+let i = 0;
 
+while ( i < numeros.length) {
+  if (numeros[i] < 0) {
+   contador++
+    }
+    i++
+}
+
+export const resposta03 = contador;
 /* Questão 04
 Utilizando um laço de repetição while, faça a soma de todos os múltiplos de 7 
 entre 1 e 100 (incluindo 100). Armazene o resultado na variável resposta04.
@@ -231,7 +232,9 @@ while (adicao <= 100) {
 }
 
 export const resposta04 = mult7;
+
 // Lista para as questões 5 a 10:
+
 const nomes = ["Ana", "Bruno", "Carla", "Daniel", "Eduarda", "Fábio", "Gabriela", "Hugo", "Isabela", "João"];
 /* DICA
 Lembrem-se que para JavaScript, textos são listas de caracteres, e portanto possuem
@@ -264,7 +267,7 @@ Armazene o novo array na variável resposta06.
 // Escreva o código da solução abaixo:
 const sopar = []
 let i2 = 0;
-while (i2 <= 8) {
+while (i2 < nomes.length) {
   sopar[sopar.length] = nomes[i2];
   i2 += 2;
 }
@@ -342,7 +345,8 @@ while (i6 < nomes.length) {
   if (nomes[i6].length > maiorNome.length) {
     maiorNome = nomes[i6]; // se for maior, substitui
   }
+  i6++;
 }
-i6++;
+
 
 export const resposta10 = maiorNome;
